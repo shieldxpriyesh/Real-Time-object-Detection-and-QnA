@@ -1,0 +1,20 @@
+# Virtual Environments
+venv/
+venv_lite/
+venv_onnx/
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Large Model Files
+*.onnx
+*.pt
+
+# OS generated files
+.DS_Store
+
+# Datasets
+dataset/pen/
+
