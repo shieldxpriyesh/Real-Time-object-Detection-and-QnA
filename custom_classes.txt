@@ -1,4 +1,4 @@
-# Add your custom class names here, one per line.
+# Add your custom class names here
 # Example:
 # wallet
 # keys
